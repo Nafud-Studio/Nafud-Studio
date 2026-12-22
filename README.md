@@ -13,7 +13,7 @@
 - نطاق باسمك، وبريد إلكتروني رسمي يحمل الاسم نفسه
 - عناية شهرية بالأسعار والصور والمعلومات
 
-**منتجاتنا:** حسمى، إضافة لمتصفح Chrome تفحص طريقة عرض العربية في صفحات الويب. قريبًا.
+**منتجاتنا:** [حسمى](https://github.com/Nafud-Studio/hisma)، إضافة لمتصفح Chrome تفحص طريقة عرض العربية في صفحات الويب. قريبًا في متجر Chrome.
 
 </div>
 
@@ -26,7 +26,7 @@ We design websites in Arabic and English for businesses in Riyadh and across the
 - A domain in your name, and an email address that matches it
 - Monthly care for prices, photos and information
 
-**Products:** Hisma, a Chrome extension that checks how web pages show Arabic. Coming soon.
+**Products:** [Hisma](https://github.com/Nafud-Studio/hisma), a Chrome extension that checks how web pages show Arabic. Coming soon to the Chrome Web Store.
 
 ---
 
