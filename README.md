@@ -31,5 +31,5 @@ We design websites in Arabic and English for businesses in Riyadh and across the
 ---
 
 <p align="center">
-  <a href="https://nafudstudio.com">nafudstudio.com</a> · <a href="https://www.instagram.com/nafudstudio/">Instagram</a> · <a href="https://x.com/nafudstudio">X</a> · <a href="mailto:hello@nafudstudio.com">hello@nafudstudio.com</a>
+  <a href="https://nafudstudio.com">nafudstudio.com</a> · <a href="https://www.instagram.com/nafudstudio/">Instagram</a> · <a href="https://x.com/nafudstudio">X</a> · <a href="https://www.snapchat.com/@nafudstudio">Snapchat</a> · <a href="mailto:hello@nafudstudio.com">hello@nafudstudio.com</a>
 </p>
